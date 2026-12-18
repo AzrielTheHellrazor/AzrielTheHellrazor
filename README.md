@@ -4,14 +4,6 @@ Most of my public work lives at the intersection of **Web3 infrastructure** (Ste
 
 ---
 
-### Selected Open-Source Contributions
-
-- [**k2-fsa/icefall**](https://github.com/k2-fsa/icefall/pull/2143) (`#2143`): Disabled `GradScaler` when running Zipformer training with `bfloat16` AMP.
-- [**petoncle/mousemaster**](https://github.com/petoncle/mousemaster/pull/134) (`#133`, `#134`): Fixed macOS injected modifier flag handling, sink-held key releases, and following-indicator latency.
-- [**MaestroAI-Company/opera**](https://github.com/MaestroAI-Company/opera/pull/17) (`#14`, `#17`, `#21`): Fixed Android `OverlayActivity` lock-screen display/wake behavior and added Turkish i18n + TTS locale support.
-
----
-
 ### Open-Source Projects
 
 Start with **`portus`** for institutional Web3 treasury architecture, **`beyin-starter`** for local-first multi-agent memory/MCP tooling, or **`polymarket-agent`** for AI + on-chain markets.
